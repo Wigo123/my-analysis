@@ -1,0 +1,23 @@
+﻿# Original and generated datasets remain local.
+/data/raw/*
+!/data/raw/.gitkeep
+/data/derived/*
+!/data/derived/.gitkeep
+
+# Temporary files.
+/tmp/
+/work/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local environments and credentials.
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Operating-system files.
+Thumbs.db
+.DS_Store
