@@ -1,0 +1,9 @@
+table,column,date_min,date_max,missing_rows,invalid_nonempty_dates
+appearances,date,2012-07-03T00:00:00+00:00,2026-06-28T00:00:00+00:00,0,0
+game_events,date,2006-06-09T00:00:00+00:00,2026-07-06T00:00:00+00:00,0,0
+game_lineups,date,2013-07-02T00:00:00+00:00,2026-07-06T00:00:00+00:00,0,0
+games,date,2006-06-09T00:00:00+00:00,2026-07-06T00:00:00+00:00,0,0
+player_valuations,date,2000-01-20T00:00:00+00:00,2026-06-12T00:00:00+00:00,0,0
+players,date_of_birth,1968-07-31T00:00:00+00:00,2011-02-23T00:00:00+00:00,49,0
+players,contract_expiration_date,2000-05-31T00:00:00+00:00,2035-06-30T00:00:00+00:00,18569,0
+transfers,transfer_date,1993-07-01T00:00:00+00:00,2030-06-30T00:00:00+00:00,0,0

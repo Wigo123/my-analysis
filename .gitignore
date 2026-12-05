@@ -21,3 +21,10 @@ venv/
 # Operating-system files.
 Thumbs.db
 .DS_Store
+
+# Identifying answer files and local verification material.
+/outputs/
+/results/verification_claims.md
+/results/independent_verification.md
+/results/historical*_review.md
+/results/column_quality.csv

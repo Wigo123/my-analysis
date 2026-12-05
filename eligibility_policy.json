@@ -1,0 +1,20 @@
+{
+  "policy_version": "possession-play-v1",
+  "adopted_date": "2026-11-19",
+  "authorization": "User asked the agent to complete the recommended next steps.",
+  "start_date": "2012-07-03",
+  "end_date": "2026-06-28",
+  "countries": ["England", "Spain", "Germany", "Italy", "France", "Portugal", "Netherlands"],
+  "club_universe": "Historical first-tier domestic-league participants observed in games during this window; not all-time membership",
+  "qualifying_appearance": "Recorded actual senior competitive participation for the match-time club, with positive recorded minutes",
+  "zero_minutes": "Unresolved pending independent participation evidence; not included in confirmed index",
+  "loans": "Receiving club qualifies through appearances; contract ownership and registration alone never qualify",
+  "repeat_spells": "One distinct membership per player and club; retain all qualifying appearances as evidence",
+  "reserve_teams": "Exclude youth, reserve and B-team entities; flag suspicious names rather than merge into parent",
+  "outside_top_division": "Count qualifying cup, continental and other known senior competitive appearances once a club belongs to the universe",
+  "included_competition_subtypes": ["first_tier", "domestic_cup", "domestic_super_cup", "play_off", "uefa_champions_league", "uefa_champions_league_qualifying", "uefa_super_cup", "uefa_europa_league", "uefa_europa_league_qualifying", "uefa_conference_league", "uefa_conference_league_qualifying"],
+  "excluded_competition_type": "national_team_competition",
+  "unknown_competitions": "Unresolved; excluded from confirmed evidence with counts recorded",
+  "unknown_identities": "Unresolved; do not invent missing player profiles",
+  "coverage_claim": "Observed snapshot answers only; absence is not evidence of no historical club spell"
+}

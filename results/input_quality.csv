@@ -1,0 +1,13 @@
+table,rows,columns,exact_duplicate_excess_rows,missing_cells,row_grain
+appearances,1894350,13,0,2,One recorded player appearance in one match; participation semantics still require independent checks.
+club_games,177916,11,0,104884,One participating team's perspective on one match; normally two rows per match.
+clubs,796,17,0,1287,"One club profile snapshot, not one historical club-season."
+competitions,65,11,0,39,"One competition profile, not one competition-season."
+countries,124,8,0,0,One country profile snapshot.
+game_events,1274469,11,0,1823270,"One recorded match event, potentially referencing multiple players."
+game_lineups,3179016,10,0,3,"One listed player in a match lineup, including bench listings; not necessarily an appearance."
+games,88958,23,0,81774,"One match, with home and away teams and competition."
+national_teams,124,17,0,137,"One national-team profile snapshot, not a club."
+player_valuations,656301,6,0,92973,"One recorded player market valuation on a date; candidate player/date grain is tested, not assumed."
+players,50149,26,0,199373,"One player profile snapshot, not the player's full career or one player-season."
+transfers,175165,10,0,129686,One recorded player movement between source and destination clubs on a date; not proof of participation.

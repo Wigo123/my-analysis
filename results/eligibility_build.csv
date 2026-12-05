@@ -1,0 +1,13 @@
+stage,input_rows,output_rows,removed_or_collapsed_rows,reason
+competition_map,65,60,5,Explicit senior-competition subtype allowlist; national/unknown classes not confirmed
+historical_league_games,88958,33603,55355,Seven countries' first-tier games within the frozen evidence window
+club_universe,67206,240,66966,"Distinct historical league participant IDs; profiles enrich names, not membership"
+reserve_review,240,240,0,Review name flags using documented first-team overrides; unresolved flags excluded; no parent-team merging
+windowed,1894350,1894350,0,Inclusive frozen appearance dates
+with_game,1894350,1894350,0,Require a matching game
+in_universe,1894350,1130794,763556,Require a non-flagged historical first-tier club in the seven-country universe
+with_participant,1130794,1130794,0,"Require consistent match-time club, date and competition"
+competitive,1130794,1117850,12944,Known senior competitive class; do not infer unknown competition eligibility
+with_identity,1117850,1117850,0,Require a resolvable player profile; missing identities are unresolved
+positive_minutes,1117850,1117848,2,Strictly numeric positive participation; zero/blank/malformed values remain unconfirmed
+distinct_memberships,1117848,28775,1089073,Collapse repeated qualifying appearances into one player/club membership; all evidence retained separately

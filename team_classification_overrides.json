@@ -1,0 +1,16 @@
+{
+  "403": {
+    "classification": "first_team",
+    "name": "Willem II Tilburg",
+    "reason": "II is part of the senior club's name, referring to King Willem II; it does not mark a reserve team.",
+    "source": "https://www.willem-ii.nl/artikel/willem-ii-presenteert-nieuwe-clublogo",
+    "checked_date": "2026-11-19"
+  },
+  "2457": {
+    "classification": "first_team",
+    "name": "B SAD",
+    "reason": "B SAD is the name of a separate professional first-team entity, not a B-team suffix. Preserve its source identity; do not merge it with another Belenenses entity.",
+    "source": "https://www.fpf.pt/DownloadDocument.ashx?id=20842",
+    "checked_date": "2026-11-19"
+  }
+}

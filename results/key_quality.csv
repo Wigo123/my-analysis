@@ -1,0 +1,17 @@
+table,candidate_key,rows_with_missing_key,duplicate_nonempty_key_groups,excess_rows_on_nonempty_key
+appearances,appearance_id,0,0,0
+appearances,game_id+player_id,0,0,0
+club_games,game_id+club_id,0,0,0
+clubs,club_id,0,0,0
+competitions,competition_id,0,0,0
+countries,country_id,0,0,0
+game_events,game_event_id,0,0,0
+game_lineups,game_lineups_id,0,0,0
+game_lineups,game_id+player_id,0,12,12
+games,game_id,0,0,0
+national_teams,national_team_id,0,0,0
+player_valuations,player_id+date,0,0,0
+players,player_id,0,0,0
+transfers,player_id+transfer_date+from_club_id+to_club_id,0,0,0
+game_lineups,game_id+player_id+club_id,0,12,12
+transfers,player_id+transfer_date,0,118,118
