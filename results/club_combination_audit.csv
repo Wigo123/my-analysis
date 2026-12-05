@@ -1,0 +1,20 @@
+﻿stage,before,after,reason
+outside_club_identity,796,556,"Outside universe, named club profile, outside national ID namespace, reserve-name screen"
+window,1894350,1894350,Appearance date in frozen inclusive window
+match_join,1894350,1894350,Matching game ID
+match_consistency,1894350,1894350,Match-time club participated and match date and competition agree
+competition,1894350,1877123,Frozen senior competitive allowlist
+player_identity,1877123,1877121,Matching player profile with a nonblank name
+minutes,1877121,1877118,Positive minutes under frozen parser
+club_identity,1877118,1869458,Frozen selected club or screened outside club
+unique_memberships,1869458,55421,Collapse repeated player-club appearances
+selected_appearances,1869458,1117848,Restrict to frozen clubs
+league_only,1117848,966776,Restrict to matches in the seven selected domestic top flights
+league_memberships,966776,27034,Collapse repeat league appearances into player-club memberships
+club_season_coverage_join,27034,27034,League memberships with at least one match to the club-season coverage audit
+frozen_membership_reconciliation,55421,28775,Selected distinct memberships match the frozen index exactly
+outside_memberships,55421,26646,Count distinct evidenced memberships outside the frozen 240 clubs
+primary_comparison_population,28271,15706,At least one selected club
+primary_ranking_population,15706,6871,At least two selected clubs
+shortlist36_comparison_population,28271,4308,At least one selected club
+shortlist36_ranking_population,4308,1054,At least two selected clubs

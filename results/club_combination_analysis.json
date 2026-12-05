@@ -1,0 +1,108 @@
+{
+  "window": [
+    "2012-07-03",
+    "2026-06-28"
+  ],
+  "scopes": {
+    "primary": {
+      "clubs": 240,
+      "possible_pairs": 28680,
+      "covered_pairs": 9396,
+      "players": 15706,
+      "candidates": 6871,
+      "top_pairs": 45,
+      "top_clubs": 10,
+      "top_ties": 1,
+      "player_pair_total": 23720,
+      "league_only_top_pairs": 36,
+      "league_only_top_ties": 5,
+      "league_only_candidates": 6450,
+      "players_with_pair_loss": 862,
+      "players_with_outside_clubs": 4105,
+      "correlations": {
+        "All players": {
+          "players": 15706,
+          "total": 0.817029932068767,
+          "outside": 0.07770588260671245
+        },
+        "All matched seasons at least 95%": {
+          "players": 14880,
+          "total": 0.821875170658336,
+          "outside": 0.07504382202660415
+        },
+        "No matched season": {
+          "players": 805,
+          "total": 0.3464355889578854,
+          "outside": 0.0741127056789104
+        },
+        "Some matched seasons below 95%": {
+          "players": 21,
+          "total": 0.6635240126480467,
+          "outside": -0.26828456206585743
+        }
+      }
+    },
+    "shortlist36": {
+      "clubs": 36,
+      "possible_pairs": 630,
+      "covered_pairs": 541,
+      "players": 4308,
+      "candidates": 1054,
+      "top_pairs": 21,
+      "top_clubs": 7,
+      "top_ties": 1,
+      "player_pair_total": 2051,
+      "league_only_top_pairs": 21,
+      "league_only_top_ties": 1,
+      "league_only_candidates": 1008,
+      "players_with_pair_loss": 57,
+      "players_with_outside_clubs": 3191,
+      "correlations": {
+        "All players": {
+          "players": 4308,
+          "total": 0.40891744708629213,
+          "outside": 0.05523174878627963
+        },
+        "All matched seasons at least 95%": {
+          "players": 3994,
+          "total": 0.40580087707640844,
+          "outside": 0.035759431323808794
+        },
+        "No matched season": {
+          "players": 308,
+          "total": 0.022121372514394645,
+          "outside": -0.05294648299972829
+        },
+        "Some matched seasons below 95%": {
+          "players": 6,
+          "total": 0.25425669046549126,
+          "outside": -0.3651483716701107
+        }
+      }
+    }
+  },
+  "audit_counts": {
+    "input": 1894350,
+    "window": 1894350,
+    "match_join": 1894350,
+    "match_consistency": 1894350,
+    "competition": 1877123,
+    "player_identity": 1877121,
+    "minutes": 1877118,
+    "club_identity": 1869458,
+    "outside_appearances": 751610,
+    "selected_appearances": 1117848,
+    "league_appearances": 966776
+  },
+  "outside_memberships": 26646,
+  "archive_sha256": "5971ec002b9d7b3e99358ed28b0518e7f384549db53075efc273cc57f7dacdf1",
+  "career_index_sha256": "2bbbeec0d1766b416829d67549c084d54f4338c38ed12bbff7a2e44db7d57d49",
+  "shortlist_sha256": "d9ba5cf752ce5512771911549d5a1f4ae7ae0100e661a59e7a58d6c43eccb08d",
+  "coverage_sha256": "484ea72feac21791c8607b52effc7d30eda040e3b6760611ef99e378b282f9ba",
+  "script_sha256": "3239819198214155fb8368cd343dfb4e69559d88ceac8a9ec028beb12b475f74",
+  "python": "3.12.16",
+  "sqlite": "3.53.1",
+  "reportlab": "4.4.9",
+  "model_calls": 0,
+  "random_seed": null
+}

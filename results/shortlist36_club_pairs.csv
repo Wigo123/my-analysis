@@ -1,0 +1,631 @@
+﻿first_club,second_club,observed_players
+Olympique Lyon,Valencia CF,3
+Olympique Lyon,LOSC Lille,8
+Olympique Lyon,Arsenal FC,3
+Olympique Lyon,Associazione Sportiva Roma,9
+Olympique Lyon,Atlético de Madrid,4
+Olympique Lyon,FC Barcelona,2
+Olympique Lyon,Tottenham Hotspur,3
+Olympique Lyon,Bayer 04 Leverkusen,1
+Olympique Lyon,Borussia Dortmund,0
+Olympique Lyon,AS Monaco,8
+Olympique Lyon,Feyenoord Rotterdam,0
+Olympique Lyon,RB Leipzig,1
+Olympique Lyon,Olympique Marseille,10
+Olympique Lyon,Bayern Munich,2
+Olympique Lyon,Manchester City,1
+Olympique Lyon,SL Benfica,3
+Olympique Lyon,Liverpool FC,3
+Olympique Lyon,FC Schalke 04,1
+Olympique Lyon,Sporting CP,4
+Olympique Lyon,Sevilla FC,3
+Olympique Lyon,PSV Eindhoven,3
+Olympique Lyon,Società Sportiva Lazio S.p.A.,1
+Olympique Lyon,Hamburger SV,3
+Olympique Lyon,Real Madrid,3
+Olympique Lyon,Inter Milan,1
+Olympique Lyon,AC Milan,3
+Olympique Lyon,Juventus FC,1
+Olympique Lyon,Paris Saint-Germain,3
+Olympique Lyon,Ajax Amsterdam,4
+Olympique Lyon,AS Saint-Étienne,1
+Olympique Lyon,SSC Napoli,2
+Olympique Lyon,Athletic Bilbao,0
+Olympique Lyon,Chelsea FC,5
+Olympique Lyon,FC Porto,2
+Olympique Lyon,Manchester United,5
+Valencia CF,LOSC Lille,1
+Valencia CF,Arsenal FC,6
+Valencia CF,Associazione Sportiva Roma,5
+Valencia CF,Atlético de Madrid,10
+Valencia CF,FC Barcelona,14
+Valencia CF,Tottenham Hotspur,3
+Valencia CF,Bayer 04 Leverkusen,1
+Valencia CF,Borussia Dortmund,2
+Valencia CF,AS Monaco,3
+Valencia CF,Feyenoord Rotterdam,0
+Valencia CF,RB Leipzig,2
+Valencia CF,Olympique Marseille,4
+Valencia CF,Bayern Munich,2
+Valencia CF,Manchester City,7
+Valencia CF,SL Benfica,15
+Valencia CF,Liverpool FC,3
+Valencia CF,FC Schalke 04,1
+Valencia CF,Sporting CP,7
+Valencia CF,Sevilla FC,10
+Valencia CF,PSV Eindhoven,4
+Valencia CF,Società Sportiva Lazio S.p.A.,3
+Valencia CF,Hamburger SV,0
+Valencia CF,Real Madrid,3
+Valencia CF,Inter Milan,5
+Valencia CF,AC Milan,5
+Valencia CF,Juventus FC,4
+Valencia CF,Paris Saint-Germain,7
+Valencia CF,Ajax Amsterdam,2
+Valencia CF,AS Saint-Étienne,1
+Valencia CF,SSC Napoli,2
+Valencia CF,Athletic Bilbao,3
+Valencia CF,Chelsea FC,2
+Valencia CF,FC Porto,6
+Valencia CF,Manchester United,4
+LOSC Lille,Arsenal FC,6
+LOSC Lille,Associazione Sportiva Roma,3
+LOSC Lille,Atlético de Madrid,3
+LOSC Lille,FC Barcelona,4
+LOSC Lille,Tottenham Hotspur,2
+LOSC Lille,Bayer 04 Leverkusen,2
+LOSC Lille,Borussia Dortmund,2
+LOSC Lille,AS Monaco,9
+LOSC Lille,Feyenoord Rotterdam,2
+LOSC Lille,RB Leipzig,0
+LOSC Lille,Olympique Marseille,10
+LOSC Lille,Bayern Munich,2
+LOSC Lille,Manchester City,1
+LOSC Lille,SL Benfica,6
+LOSC Lille,Liverpool FC,1
+LOSC Lille,FC Schalke 04,3
+LOSC Lille,Sporting CP,2
+LOSC Lille,Sevilla FC,5
+LOSC Lille,PSV Eindhoven,1
+LOSC Lille,Società Sportiva Lazio S.p.A.,1
+LOSC Lille,Hamburger SV,0
+LOSC Lille,Real Madrid,0
+LOSC Lille,Inter Milan,1
+LOSC Lille,AC Milan,7
+LOSC Lille,Juventus FC,5
+LOSC Lille,Paris Saint-Germain,10
+LOSC Lille,Ajax Amsterdam,4
+LOSC Lille,AS Saint-Étienne,5
+LOSC Lille,SSC Napoli,3
+LOSC Lille,Athletic Bilbao,0
+LOSC Lille,Chelsea FC,2
+LOSC Lille,FC Porto,2
+LOSC Lille,Manchester United,2
+Arsenal FC,Associazione Sportiva Roma,7
+Arsenal FC,Atlético de Madrid,3
+Arsenal FC,FC Barcelona,7
+Arsenal FC,Tottenham Hotspur,0
+Arsenal FC,Bayer 04 Leverkusen,4
+Arsenal FC,Borussia Dortmund,4
+Arsenal FC,AS Monaco,2
+Arsenal FC,Feyenoord Rotterdam,2
+Arsenal FC,RB Leipzig,1
+Arsenal FC,Olympique Marseille,9
+Arsenal FC,Bayern Munich,1
+Arsenal FC,Manchester City,4
+Arsenal FC,SL Benfica,1
+Arsenal FC,Liverpool FC,2
+Arsenal FC,FC Schalke 04,2
+Arsenal FC,Sporting CP,4
+Arsenal FC,Sevilla FC,3
+Arsenal FC,PSV Eindhoven,3
+Arsenal FC,Società Sportiva Lazio S.p.A.,2
+Arsenal FC,Hamburger SV,2
+Arsenal FC,Real Madrid,4
+Arsenal FC,Inter Milan,4
+Arsenal FC,AC Milan,2
+Arsenal FC,Juventus FC,5
+Arsenal FC,Paris Saint-Germain,2
+Arsenal FC,Ajax Amsterdam,5
+Arsenal FC,AS Saint-Étienne,3
+Arsenal FC,SSC Napoli,2
+Arsenal FC,Athletic Bilbao,1
+Arsenal FC,Chelsea FC,11
+Arsenal FC,FC Porto,2
+Arsenal FC,Manchester United,4
+Associazione Sportiva Roma,Atlético de Madrid,2
+Associazione Sportiva Roma,FC Barcelona,6
+Associazione Sportiva Roma,Tottenham Hotspur,4
+Associazione Sportiva Roma,Bayer 04 Leverkusen,5
+Associazione Sportiva Roma,Borussia Dortmund,3
+Associazione Sportiva Roma,AS Monaco,4
+Associazione Sportiva Roma,Feyenoord Rotterdam,1
+Associazione Sportiva Roma,RB Leipzig,3
+Associazione Sportiva Roma,Olympique Marseille,8
+Associazione Sportiva Roma,Bayern Munich,4
+Associazione Sportiva Roma,Manchester City,4
+Associazione Sportiva Roma,SL Benfica,6
+Associazione Sportiva Roma,Liverpool FC,4
+Associazione Sportiva Roma,FC Schalke 04,1
+Associazione Sportiva Roma,Sporting CP,4
+Associazione Sportiva Roma,Sevilla FC,5
+Associazione Sportiva Roma,PSV Eindhoven,7
+Associazione Sportiva Roma,Società Sportiva Lazio S.p.A.,3
+Associazione Sportiva Roma,Hamburger SV,0
+Associazione Sportiva Roma,Real Madrid,4
+Associazione Sportiva Roma,Inter Milan,12
+Associazione Sportiva Roma,AC Milan,9
+Associazione Sportiva Roma,Juventus FC,10
+Associazione Sportiva Roma,Paris Saint-Germain,7
+Associazione Sportiva Roma,Ajax Amsterdam,6
+Associazione Sportiva Roma,AS Saint-Étienne,2
+Associazione Sportiva Roma,SSC Napoli,8
+Associazione Sportiva Roma,Athletic Bilbao,0
+Associazione Sportiva Roma,Chelsea FC,9
+Associazione Sportiva Roma,FC Porto,4
+Associazione Sportiva Roma,Manchester United,4
+Atlético de Madrid,FC Barcelona,8
+Atlético de Madrid,Tottenham Hotspur,6
+Atlético de Madrid,Bayer 04 Leverkusen,2
+Atlético de Madrid,Borussia Dortmund,1
+Atlético de Madrid,AS Monaco,7
+Atlético de Madrid,Feyenoord Rotterdam,1
+Atlético de Madrid,RB Leipzig,4
+Atlético de Madrid,Olympique Marseille,5
+Atlético de Madrid,Bayern Munich,1
+Atlético de Madrid,Manchester City,3
+Atlético de Madrid,SL Benfica,6
+Atlético de Madrid,Liverpool FC,2
+Atlético de Madrid,FC Schalke 04,0
+Atlético de Madrid,Sporting CP,5
+Atlético de Madrid,Sevilla FC,12
+Atlético de Madrid,PSV Eindhoven,2
+Atlético de Madrid,Società Sportiva Lazio S.p.A.,0
+Atlético de Madrid,Hamburger SV,0
+Atlético de Madrid,Real Madrid,5
+Atlético de Madrid,Inter Milan,4
+Atlético de Madrid,AC Milan,6
+Atlético de Madrid,Juventus FC,2
+Atlético de Madrid,Paris Saint-Germain,2
+Atlético de Madrid,Ajax Amsterdam,1
+Atlético de Madrid,AS Saint-Étienne,1
+Atlético de Madrid,SSC Napoli,1
+Atlético de Madrid,Athletic Bilbao,2
+Atlético de Madrid,Chelsea FC,10
+Atlético de Madrid,FC Porto,5
+Atlético de Madrid,Manchester United,4
+FC Barcelona,Tottenham Hotspur,3
+FC Barcelona,Bayer 04 Leverkusen,0
+FC Barcelona,Borussia Dortmund,6
+FC Barcelona,AS Monaco,4
+FC Barcelona,Feyenoord Rotterdam,1
+FC Barcelona,RB Leipzig,2
+FC Barcelona,Olympique Marseille,3
+FC Barcelona,Bayern Munich,5
+FC Barcelona,Manchester City,6
+FC Barcelona,SL Benfica,5
+FC Barcelona,Liverpool FC,4
+FC Barcelona,FC Schalke 04,3
+FC Barcelona,Sporting CP,4
+FC Barcelona,Sevilla FC,11
+FC Barcelona,PSV Eindhoven,4
+FC Barcelona,Società Sportiva Lazio S.p.A.,2
+FC Barcelona,Hamburger SV,1
+FC Barcelona,Real Madrid,2
+FC Barcelona,Inter Milan,7
+FC Barcelona,AC Milan,7
+FC Barcelona,Juventus FC,7
+FC Barcelona,Paris Saint-Germain,7
+FC Barcelona,Ajax Amsterdam,3
+FC Barcelona,AS Saint-Étienne,1
+FC Barcelona,SSC Napoli,0
+FC Barcelona,Athletic Bilbao,2
+FC Barcelona,Chelsea FC,9
+FC Barcelona,FC Porto,4
+FC Barcelona,Manchester United,4
+Tottenham Hotspur,Bayer 04 Leverkusen,1
+Tottenham Hotspur,Borussia Dortmund,1
+Tottenham Hotspur,AS Monaco,4
+Tottenham Hotspur,Feyenoord Rotterdam,0
+Tottenham Hotspur,RB Leipzig,2
+Tottenham Hotspur,Olympique Marseille,3
+Tottenham Hotspur,Bayern Munich,6
+Tottenham Hotspur,Manchester City,2
+Tottenham Hotspur,SL Benfica,3
+Tottenham Hotspur,Liverpool FC,2
+Tottenham Hotspur,FC Schalke 04,4
+Tottenham Hotspur,Sporting CP,3
+Tottenham Hotspur,Sevilla FC,7
+Tottenham Hotspur,PSV Eindhoven,4
+Tottenham Hotspur,Società Sportiva Lazio S.p.A.,0
+Tottenham Hotspur,Hamburger SV,3
+Tottenham Hotspur,Real Madrid,2
+Tottenham Hotspur,Inter Milan,2
+Tottenham Hotspur,AC Milan,2
+Tottenham Hotspur,Juventus FC,5
+Tottenham Hotspur,Paris Saint-Germain,6
+Tottenham Hotspur,Ajax Amsterdam,5
+Tottenham Hotspur,AS Saint-Étienne,1
+Tottenham Hotspur,SSC Napoli,4
+Tottenham Hotspur,Athletic Bilbao,1
+Tottenham Hotspur,Chelsea FC,3
+Tottenham Hotspur,FC Porto,0
+Tottenham Hotspur,Manchester United,2
+Bayer 04 Leverkusen,Borussia Dortmund,10
+Bayer 04 Leverkusen,AS Monaco,4
+Bayer 04 Leverkusen,Feyenoord Rotterdam,0
+Bayer 04 Leverkusen,RB Leipzig,6
+Bayer 04 Leverkusen,Olympique Marseille,1
+Bayer 04 Leverkusen,Bayern Munich,5
+Bayer 04 Leverkusen,Manchester City,2
+Bayer 04 Leverkusen,SL Benfica,1
+Bayer 04 Leverkusen,Liverpool FC,4
+Bayer 04 Leverkusen,FC Schalke 04,2
+Bayer 04 Leverkusen,Sporting CP,1
+Bayer 04 Leverkusen,Sevilla FC,3
+Bayer 04 Leverkusen,PSV Eindhoven,6
+Bayer 04 Leverkusen,Società Sportiva Lazio S.p.A.,0
+Bayer 04 Leverkusen,Hamburger SV,8
+Bayer 04 Leverkusen,Real Madrid,3
+Bayer 04 Leverkusen,Inter Milan,1
+Bayer 04 Leverkusen,AC Milan,1
+Bayer 04 Leverkusen,Juventus FC,2
+Bayer 04 Leverkusen,Paris Saint-Germain,4
+Bayer 04 Leverkusen,Ajax Amsterdam,3
+Bayer 04 Leverkusen,AS Saint-Étienne,1
+Bayer 04 Leverkusen,SSC Napoli,1
+Bayer 04 Leverkusen,Athletic Bilbao,0
+Bayer 04 Leverkusen,Chelsea FC,3
+Bayer 04 Leverkusen,FC Porto,1
+Bayer 04 Leverkusen,Manchester United,2
+Borussia Dortmund,AS Monaco,1
+Borussia Dortmund,Feyenoord Rotterdam,0
+Borussia Dortmund,RB Leipzig,4
+Borussia Dortmund,Olympique Marseille,3
+Borussia Dortmund,Bayern Munich,9
+Borussia Dortmund,Manchester City,5
+Borussia Dortmund,SL Benfica,3
+Borussia Dortmund,Liverpool FC,3
+Borussia Dortmund,FC Schalke 04,1
+Borussia Dortmund,Sporting CP,0
+Borussia Dortmund,Sevilla FC,3
+Borussia Dortmund,PSV Eindhoven,5
+Borussia Dortmund,Società Sportiva Lazio S.p.A.,2
+Borussia Dortmund,Hamburger SV,0
+Borussia Dortmund,Real Madrid,2
+Borussia Dortmund,Inter Milan,4
+Borussia Dortmund,AC Milan,2
+Borussia Dortmund,Juventus FC,1
+Borussia Dortmund,Paris Saint-Germain,4
+Borussia Dortmund,Ajax Amsterdam,1
+Borussia Dortmund,AS Saint-Étienne,3
+Borussia Dortmund,SSC Napoli,0
+Borussia Dortmund,Athletic Bilbao,0
+Borussia Dortmund,Chelsea FC,8
+Borussia Dortmund,FC Porto,1
+Borussia Dortmund,Manchester United,5
+AS Monaco,Feyenoord Rotterdam,1
+AS Monaco,RB Leipzig,3
+AS Monaco,Olympique Marseille,7
+AS Monaco,Bayern Munich,3
+AS Monaco,Manchester City,4
+AS Monaco,SL Benfica,6
+AS Monaco,Liverpool FC,2
+AS Monaco,FC Schalke 04,4
+AS Monaco,Sporting CP,5
+AS Monaco,Sevilla FC,7
+AS Monaco,PSV Eindhoven,4
+AS Monaco,Società Sportiva Lazio S.p.A.,2
+AS Monaco,Hamburger SV,0
+AS Monaco,Real Madrid,6
+AS Monaco,Inter Milan,3
+AS Monaco,AC Milan,9
+AS Monaco,Juventus FC,3
+AS Monaco,Paris Saint-Germain,5
+AS Monaco,Ajax Amsterdam,2
+AS Monaco,AS Saint-Étienne,5
+AS Monaco,SSC Napoli,2
+AS Monaco,Athletic Bilbao,0
+AS Monaco,Chelsea FC,7
+AS Monaco,FC Porto,4
+AS Monaco,Manchester United,4
+Feyenoord Rotterdam,RB Leipzig,1
+Feyenoord Rotterdam,Olympique Marseille,3
+Feyenoord Rotterdam,Bayern Munich,0
+Feyenoord Rotterdam,Manchester City,2
+Feyenoord Rotterdam,SL Benfica,3
+Feyenoord Rotterdam,Liverpool FC,3
+Feyenoord Rotterdam,FC Schalke 04,1
+Feyenoord Rotterdam,Sporting CP,2
+Feyenoord Rotterdam,Sevilla FC,1
+Feyenoord Rotterdam,PSV Eindhoven,5
+Feyenoord Rotterdam,Società Sportiva Lazio S.p.A.,1
+Feyenoord Rotterdam,Hamburger SV,0
+Feyenoord Rotterdam,Real Madrid,0
+Feyenoord Rotterdam,Inter Milan,1
+Feyenoord Rotterdam,AC Milan,1
+Feyenoord Rotterdam,Juventus FC,0
+Feyenoord Rotterdam,Paris Saint-Germain,0
+Feyenoord Rotterdam,Ajax Amsterdam,5
+Feyenoord Rotterdam,AS Saint-Étienne,0
+Feyenoord Rotterdam,SSC Napoli,0
+Feyenoord Rotterdam,Athletic Bilbao,0
+Feyenoord Rotterdam,Chelsea FC,1
+Feyenoord Rotterdam,FC Porto,3
+Feyenoord Rotterdam,Manchester United,3
+RB Leipzig,Olympique Marseille,1
+RB Leipzig,Bayern Munich,3
+RB Leipzig,Manchester City,2
+RB Leipzig,SL Benfica,1
+RB Leipzig,Liverpool FC,4
+RB Leipzig,FC Schalke 04,2
+RB Leipzig,Sporting CP,2
+RB Leipzig,Sevilla FC,2
+RB Leipzig,PSV Eindhoven,5
+RB Leipzig,Società Sportiva Lazio S.p.A.,0
+RB Leipzig,Hamburger SV,2
+RB Leipzig,Real Madrid,0
+RB Leipzig,Inter Milan,1
+RB Leipzig,AC Milan,2
+RB Leipzig,Juventus FC,1
+RB Leipzig,Paris Saint-Germain,6
+RB Leipzig,Ajax Amsterdam,2
+RB Leipzig,AS Saint-Étienne,0
+RB Leipzig,SSC Napoli,2
+RB Leipzig,Athletic Bilbao,0
+RB Leipzig,Chelsea FC,3
+RB Leipzig,FC Porto,1
+RB Leipzig,Manchester United,3
+Olympique Marseille,Bayern Munich,5
+Olympique Marseille,Manchester City,3
+Olympique Marseille,SL Benfica,5
+Olympique Marseille,Liverpool FC,2
+Olympique Marseille,FC Schalke 04,3
+Olympique Marseille,Sporting CP,1
+Olympique Marseille,Sevilla FC,10
+Olympique Marseille,PSV Eindhoven,3
+Olympique Marseille,Società Sportiva Lazio S.p.A.,5
+Olympique Marseille,Hamburger SV,0
+Olympique Marseille,Real Madrid,2
+Olympique Marseille,Inter Milan,8
+Olympique Marseille,AC Milan,5
+Olympique Marseille,Juventus FC,8
+Olympique Marseille,Paris Saint-Germain,4
+Olympique Marseille,Ajax Amsterdam,3
+Olympique Marseille,AS Saint-Étienne,5
+Olympique Marseille,SSC Napoli,4
+Olympique Marseille,Athletic Bilbao,0
+Olympique Marseille,Chelsea FC,5
+Olympique Marseille,FC Porto,3
+Olympique Marseille,Manchester United,5
+Bayern Munich,Manchester City,2
+Bayern Munich,SL Benfica,3
+Bayern Munich,Liverpool FC,8
+Bayern Munich,FC Schalke 04,8
+Bayern Munich,Sporting CP,2
+Bayern Munich,Sevilla FC,1
+Bayern Munich,PSV Eindhoven,5
+Bayern Munich,Società Sportiva Lazio S.p.A.,2
+Bayern Munich,Hamburger SV,4
+Bayern Munich,Real Madrid,5
+Bayern Munich,Inter Milan,7
+Bayern Munich,AC Milan,2
+Bayern Munich,Juventus FC,8
+Bayern Munich,Paris Saint-Germain,6
+Bayern Munich,Ajax Amsterdam,5
+Bayern Munich,AS Saint-Étienne,0
+Bayern Munich,SSC Napoli,2
+Bayern Munich,Athletic Bilbao,0
+Bayern Munich,Chelsea FC,1
+Bayern Munich,FC Porto,2
+Bayern Munich,Manchester United,6
+Manchester City,SL Benfica,7
+Manchester City,Liverpool FC,4
+Manchester City,FC Schalke 04,2
+Manchester City,Sporting CP,1
+Manchester City,Sevilla FC,9
+Manchester City,PSV Eindhoven,4
+Manchester City,Società Sportiva Lazio S.p.A.,0
+Manchester City,Hamburger SV,0
+Manchester City,Real Madrid,3
+Manchester City,Inter Milan,7
+Manchester City,AC Milan,6
+Manchester City,Juventus FC,3
+Manchester City,Paris Saint-Germain,1
+Manchester City,Ajax Amsterdam,1
+Manchester City,AS Saint-Étienne,1
+Manchester City,SSC Napoli,1
+Manchester City,Athletic Bilbao,1
+Manchester City,Chelsea FC,10
+Manchester City,FC Porto,5
+Manchester City,Manchester United,0
+SL Benfica,Liverpool FC,2
+SL Benfica,FC Schalke 04,1
+SL Benfica,Sporting CP,6
+SL Benfica,Sevilla FC,4
+SL Benfica,PSV Eindhoven,3
+SL Benfica,Società Sportiva Lazio S.p.A.,1
+SL Benfica,Hamburger SV,2
+SL Benfica,Real Madrid,4
+SL Benfica,Inter Milan,5
+SL Benfica,AC Milan,5
+SL Benfica,Juventus FC,3
+SL Benfica,Paris Saint-Germain,8
+SL Benfica,Ajax Amsterdam,3
+SL Benfica,AS Saint-Étienne,0
+SL Benfica,SSC Napoli,1
+SL Benfica,Athletic Bilbao,0
+SL Benfica,Chelsea FC,3
+SL Benfica,FC Porto,2
+SL Benfica,Manchester United,3
+Liverpool FC,FC Schalke 04,3
+Liverpool FC,Sporting CP,4
+Liverpool FC,Sevilla FC,2
+Liverpool FC,PSV Eindhoven,4
+Liverpool FC,Società Sportiva Lazio S.p.A.,3
+Liverpool FC,Hamburger SV,0
+Liverpool FC,Real Madrid,2
+Liverpool FC,Inter Milan,3
+Liverpool FC,AC Milan,5
+Liverpool FC,Juventus FC,3
+Liverpool FC,Paris Saint-Germain,3
+Liverpool FC,Ajax Amsterdam,4
+Liverpool FC,AS Saint-Étienne,0
+Liverpool FC,SSC Napoli,1
+Liverpool FC,Athletic Bilbao,0
+Liverpool FC,Chelsea FC,5
+Liverpool FC,FC Porto,5
+Liverpool FC,Manchester United,0
+FC Schalke 04,Sporting CP,0
+FC Schalke 04,Sevilla FC,4
+FC Schalke 04,PSV Eindhoven,4
+FC Schalke 04,Società Sportiva Lazio S.p.A.,0
+FC Schalke 04,Hamburger SV,5
+FC Schalke 04,Real Madrid,1
+FC Schalke 04,Inter Milan,0
+FC Schalke 04,AC Milan,2
+FC Schalke 04,Juventus FC,3
+FC Schalke 04,Paris Saint-Germain,4
+FC Schalke 04,Ajax Amsterdam,1
+FC Schalke 04,AS Saint-Étienne,1
+FC Schalke 04,SSC Napoli,0
+FC Schalke 04,Athletic Bilbao,0
+FC Schalke 04,Chelsea FC,1
+FC Schalke 04,FC Porto,1
+FC Schalke 04,Manchester United,0
+Sporting CP,Sevilla FC,6
+Sporting CP,PSV Eindhoven,4
+Sporting CP,Società Sportiva Lazio S.p.A.,4
+Sporting CP,Hamburger SV,0
+Sporting CP,Real Madrid,3
+Sporting CP,Inter Milan,3
+Sporting CP,AC Milan,1
+Sporting CP,Juventus FC,0
+Sporting CP,Paris Saint-Germain,4
+Sporting CP,Ajax Amsterdam,2
+Sporting CP,AS Saint-Étienne,1
+Sporting CP,SSC Napoli,1
+Sporting CP,Athletic Bilbao,0
+Sporting CP,Chelsea FC,1
+Sporting CP,FC Porto,3
+Sporting CP,Manchester United,4
+Sevilla FC,PSV Eindhoven,2
+Sevilla FC,Società Sportiva Lazio S.p.A.,3
+Sevilla FC,Hamburger SV,2
+Sevilla FC,Real Madrid,8
+Sevilla FC,Inter Milan,9
+Sevilla FC,AC Milan,8
+Sevilla FC,Juventus FC,1
+Sevilla FC,Paris Saint-Germain,7
+Sevilla FC,Ajax Amsterdam,6
+Sevilla FC,AS Saint-Étienne,3
+Sevilla FC,SSC Napoli,2
+Sevilla FC,Athletic Bilbao,3
+Sevilla FC,Chelsea FC,3
+Sevilla FC,FC Porto,9
+Sevilla FC,Manchester United,7
+PSV Eindhoven,Società Sportiva Lazio S.p.A.,0
+PSV Eindhoven,Hamburger SV,1
+PSV Eindhoven,Real Madrid,0
+PSV Eindhoven,Inter Milan,4
+PSV Eindhoven,AC Milan,3
+PSV Eindhoven,Juventus FC,0
+PSV Eindhoven,Paris Saint-Germain,2
+PSV Eindhoven,Ajax Amsterdam,11
+PSV Eindhoven,AS Saint-Étienne,0
+PSV Eindhoven,SSC Napoli,3
+PSV Eindhoven,Athletic Bilbao,0
+PSV Eindhoven,Chelsea FC,2
+PSV Eindhoven,FC Porto,3
+PSV Eindhoven,Manchester United,2
+Società Sportiva Lazio S.p.A.,Hamburger SV,1
+Società Sportiva Lazio S.p.A.,Real Madrid,0
+Società Sportiva Lazio S.p.A.,Inter Milan,10
+Società Sportiva Lazio S.p.A.,AC Milan,8
+Società Sportiva Lazio S.p.A.,Juventus FC,6
+Società Sportiva Lazio S.p.A.,Paris Saint-Germain,0
+Società Sportiva Lazio S.p.A.,Ajax Amsterdam,3
+Società Sportiva Lazio S.p.A.,AS Saint-Étienne,0
+Società Sportiva Lazio S.p.A.,SSC Napoli,2
+Società Sportiva Lazio S.p.A.,Athletic Bilbao,0
+Società Sportiva Lazio S.p.A.,Chelsea FC,2
+Società Sportiva Lazio S.p.A.,FC Porto,1
+Società Sportiva Lazio S.p.A.,Manchester United,2
+Hamburger SV,Real Madrid,0
+Hamburger SV,Inter Milan,1
+Hamburger SV,AC Milan,2
+Hamburger SV,Juventus FC,3
+Hamburger SV,Paris Saint-Germain,0
+Hamburger SV,Ajax Amsterdam,1
+Hamburger SV,AS Saint-Étienne,1
+Hamburger SV,SSC Napoli,1
+Hamburger SV,Athletic Bilbao,0
+Hamburger SV,Chelsea FC,0
+Hamburger SV,FC Porto,1
+Hamburger SV,Manchester United,0
+Real Madrid,Inter Milan,2
+Real Madrid,AC Milan,9
+Real Madrid,Juventus FC,7
+Real Madrid,Paris Saint-Germain,9
+Real Madrid,Ajax Amsterdam,0
+Real Madrid,AS Saint-Étienne,0
+Real Madrid,SSC Napoli,4
+Real Madrid,Athletic Bilbao,1
+Real Madrid,Chelsea FC,8
+Real Madrid,FC Porto,5
+Real Madrid,Manchester United,6
+Inter Milan,AC Milan,3
+Inter Milan,Juventus FC,7
+Inter Milan,Paris Saint-Germain,4
+Inter Milan,Ajax Amsterdam,3
+Inter Milan,AS Saint-Étienne,1
+Inter Milan,SSC Napoli,7
+Inter Milan,Athletic Bilbao,0
+Inter Milan,Chelsea FC,4
+Inter Milan,FC Porto,5
+Inter Milan,Manchester United,9
+AC Milan,Juventus FC,10
+AC Milan,Paris Saint-Germain,8
+AC Milan,Ajax Amsterdam,3
+AC Milan,AS Saint-Étienne,0
+AC Milan,SSC Napoli,7
+AC Milan,Athletic Bilbao,0
+AC Milan,Chelsea FC,15
+AC Milan,FC Porto,2
+AC Milan,Manchester United,2
+Juventus FC,Paris Saint-Germain,10
+Juventus FC,Ajax Amsterdam,4
+Juventus FC,AS Saint-Étienne,0
+Juventus FC,SSC Napoli,5
+Juventus FC,Athletic Bilbao,1
+Juventus FC,Chelsea FC,6
+Juventus FC,FC Porto,7
+Juventus FC,Manchester United,5
+Paris Saint-Germain,Ajax Amsterdam,2
+Paris Saint-Germain,AS Saint-Étienne,4
+Paris Saint-Germain,SSC Napoli,3
+Paris Saint-Germain,Athletic Bilbao,2
+Paris Saint-Germain,Chelsea FC,3
+Paris Saint-Germain,FC Porto,3
+Paris Saint-Germain,Manchester United,7
+Ajax Amsterdam,AS Saint-Étienne,0
+Ajax Amsterdam,SSC Napoli,5
+Ajax Amsterdam,Athletic Bilbao,0
+Ajax Amsterdam,Chelsea FC,3
+Ajax Amsterdam,FC Porto,3
+Ajax Amsterdam,Manchester United,9
+AS Saint-Étienne,SSC Napoli,2
+AS Saint-Étienne,Athletic Bilbao,0
+AS Saint-Étienne,Chelsea FC,4
+AS Saint-Étienne,FC Porto,1
+AS Saint-Étienne,Manchester United,0
+SSC Napoli,Athletic Bilbao,1
+SSC Napoli,Chelsea FC,8
+SSC Napoli,FC Porto,1
+SSC Napoli,Manchester United,5
+Athletic Bilbao,Chelsea FC,1
+Athletic Bilbao,FC Porto,0
+Athletic Bilbao,Manchester United,1
+Chelsea FC,FC Porto,2
+Chelsea FC,Manchester United,7
+FC Porto,Manchester United,2

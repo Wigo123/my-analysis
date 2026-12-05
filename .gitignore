@@ -28,3 +28,5 @@ Thumbs.db
 /results/independent_verification.md
 /results/historical*_review.md
 /results/column_quality.csv
+/results/local/
+blind-evaluation-private-reviewer.md

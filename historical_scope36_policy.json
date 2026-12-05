@@ -1,0 +1,393 @@
+{
+  "version": "historical-selected36-v3",
+  "adopted_date": "2026-11-23",
+  "artifact_prefix": "historical_scope36",
+  "selection": "Fixed recognizable-club study shortlist, not a measured popularity ranking or current-league-membership claim; working assumption pending optional user changes",
+  "clubs": [
+    {
+      "id": "11",
+      "name": "Arsenal",
+      "country": "England",
+      "competition": "GB1",
+      "aliases": [
+        "Arsenal",
+        "Arsenal FC"
+      ]
+    },
+    {
+      "id": "631",
+      "name": "Chelsea",
+      "country": "England",
+      "competition": "GB1",
+      "aliases": [
+        "Chelsea",
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "31",
+      "name": "Liverpool",
+      "country": "England",
+      "competition": "GB1",
+      "aliases": [
+        "Liverpool",
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "281",
+      "name": "Manchester City",
+      "country": "England",
+      "competition": "GB1",
+      "aliases": [
+        "Manchester City",
+        "Man City",
+        "Mancity"
+      ]
+    },
+    {
+      "id": "985",
+      "name": "Manchester United",
+      "country": "England",
+      "competition": "GB1",
+      "aliases": [
+        "Manchester United",
+        "Man United",
+        "Man Utd"
+      ]
+    },
+    {
+      "id": "148",
+      "name": "Tottenham Hotspur",
+      "country": "England",
+      "competition": "GB1",
+      "aliases": [
+        "Tottenham Hotspur",
+        "Tottenham",
+        "Spurs"
+      ]
+    },
+    {
+      "id": "131",
+      "name": "Barcelona",
+      "country": "Spain",
+      "competition": "ES1",
+      "aliases": [
+        "Barcelona",
+        "FC Barcelona",
+        "Barca"
+      ]
+    },
+    {
+      "id": "418",
+      "name": "Real Madrid",
+      "country": "Spain",
+      "competition": "ES1",
+      "aliases": [
+        "Real Madrid"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Atlético Madrid",
+      "country": "Spain",
+      "competition": "ES1",
+      "aliases": [
+        "Atlético Madrid",
+        "Atlético de Madrid",
+        "Atletico Madrid"
+      ]
+    },
+    {
+      "id": "368",
+      "name": "Sevilla",
+      "country": "Spain",
+      "competition": "ES1",
+      "aliases": [
+        "Sevilla",
+        "Sevilla FC"
+      ]
+    },
+    {
+      "id": "1049",
+      "name": "Valencia",
+      "country": "Spain",
+      "competition": "ES1",
+      "aliases": [
+        "Valencia",
+        "Valencia CF"
+      ]
+    },
+    {
+      "id": "621",
+      "name": "Athletic Bilbao",
+      "country": "Spain",
+      "competition": "ES1",
+      "aliases": [
+        "Athletic Bilbao",
+        "Athletic Club"
+      ]
+    },
+    {
+      "id": "27",
+      "name": "Bayern Munich",
+      "country": "Germany",
+      "competition": "L1",
+      "aliases": [
+        "Bayern Munich",
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich"
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Borussia Dortmund",
+      "country": "Germany",
+      "competition": "L1",
+      "aliases": [
+        "Borussia Dortmund",
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Bayer Leverkusen",
+      "country": "Germany",
+      "competition": "L1",
+      "aliases": [
+        "Bayer Leverkusen",
+        "Bayer 04 Leverkusen",
+        "Leverkusen"
+      ]
+    },
+    {
+      "id": "23826",
+      "name": "RB Leipzig",
+      "country": "Germany",
+      "competition": "L1",
+      "aliases": [
+        "RB Leipzig",
+        "Leipzig"
+      ]
+    },
+    {
+      "id": "33",
+      "name": "Schalke 04",
+      "country": "Germany",
+      "competition": "L1",
+      "aliases": [
+        "Schalke 04",
+        "FC Schalke 04",
+        "Schalke"
+      ]
+    },
+    {
+      "id": "41",
+      "name": "Hamburger SV",
+      "country": "Germany",
+      "competition": "L1",
+      "aliases": [
+        "Hamburger SV",
+        "Hamburg",
+        "HSV"
+      ]
+    },
+    {
+      "id": "506",
+      "name": "Juventus",
+      "country": "Italy",
+      "competition": "IT1",
+      "aliases": [
+        "Juventus",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "46",
+      "name": "Inter Milan",
+      "country": "Italy",
+      "competition": "IT1",
+      "aliases": [
+        "Inter Milan",
+        "Inter",
+        "Internazionale"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "AC Milan",
+      "country": "Italy",
+      "competition": "IT1",
+      "aliases": [
+        "AC Milan",
+        "Milan"
+      ]
+    },
+    {
+      "id": "6195",
+      "name": "Napoli",
+      "country": "Italy",
+      "competition": "IT1",
+      "aliases": [
+        "Napoli",
+        "SSC Napoli"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Roma",
+      "country": "Italy",
+      "competition": "IT1",
+      "aliases": [
+        "Roma",
+        "Associazione Sportiva Roma",
+        "AS Roma"
+      ]
+    },
+    {
+      "id": "398",
+      "name": "Lazio",
+      "country": "Italy",
+      "competition": "IT1",
+      "aliases": [
+        "Lazio",
+        "Società Sportiva Lazio S.p.A.",
+        "SS Lazio"
+      ]
+    },
+    {
+      "id": "583",
+      "name": "Paris Saint-Germain",
+      "country": "France",
+      "competition": "FR1",
+      "aliases": [
+        "Paris Saint-Germain",
+        "PSG",
+        "Paris Saint Germain"
+      ]
+    },
+    {
+      "id": "244",
+      "name": "Marseille",
+      "country": "France",
+      "competition": "FR1",
+      "aliases": [
+        "Marseille",
+        "Olympique Marseille",
+        "Olympique de Marseille"
+      ]
+    },
+    {
+      "id": "1041",
+      "name": "Lyon",
+      "country": "France",
+      "competition": "FR1",
+      "aliases": [
+        "Lyon",
+        "Olympique Lyon",
+        "Olympique Lyonnais"
+      ]
+    },
+    {
+      "id": "162",
+      "name": "Monaco",
+      "country": "France",
+      "competition": "FR1",
+      "aliases": [
+        "Monaco",
+        "AS Monaco"
+      ]
+    },
+    {
+      "id": "1082",
+      "name": "Lille",
+      "country": "France",
+      "competition": "FR1",
+      "aliases": [
+        "Lille",
+        "LOSC Lille",
+        "LOSC"
+      ]
+    },
+    {
+      "id": "618",
+      "name": "Saint-Étienne",
+      "country": "France",
+      "competition": "FR1",
+      "aliases": [
+        "Saint-Étienne",
+        "AS Saint-Étienne",
+        "Saint-Etienne",
+        "St Etienne"
+      ]
+    },
+    {
+      "id": "294",
+      "name": "Benfica",
+      "country": "Portugal",
+      "competition": "PO1",
+      "aliases": [
+        "Benfica",
+        "SL Benfica"
+      ]
+    },
+    {
+      "id": "720",
+      "name": "Porto",
+      "country": "Portugal",
+      "competition": "PO1",
+      "aliases": [
+        "Porto",
+        "FC Porto"
+      ]
+    },
+    {
+      "id": "336",
+      "name": "Sporting CP",
+      "country": "Portugal",
+      "competition": "PO1",
+      "aliases": [
+        "Sporting CP",
+        "Sporting",
+        "Sporting Lisbon"
+      ]
+    },
+    {
+      "id": "610",
+      "name": "Ajax",
+      "country": "Netherlands",
+      "competition": "NL1",
+      "aliases": [
+        "Ajax",
+        "Ajax Amsterdam",
+        "AFC Ajax"
+      ]
+    },
+    {
+      "id": "383",
+      "name": "PSV Eindhoven",
+      "country": "Netherlands",
+      "competition": "NL1",
+      "aliases": [
+        "PSV Eindhoven",
+        "PSV"
+      ]
+    },
+    {
+      "id": "234",
+      "name": "Feyenoord",
+      "country": "Netherlands",
+      "competition": "NL1",
+      "aliases": [
+        "Feyenoord",
+        "Feyenoord Rotterdam"
+      ]
+    }
+  ],
+  "eligibility": "Selected first-team ID plus mapped senior domestic top-division competition, positive numeric on-pitch count, unique profile and usable birth year",
+  "loans": "Actual receiving-club appearances qualify; ownership/registration/squad listings alone do not",
+  "unresolved": "Other competitions, cup-only spells, reserve teams, missing identities/births excluded from confirmed dataset evidence",
+  "coverage": "Observed source season aggregates only; no all-time completeness guarantee or played-in-decade support"
+}
