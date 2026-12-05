@@ -36,7 +36,7 @@ The raw-data recomputation reproduced 1,117,848 eligible in-scope appearance row
 
 I evaluated the separate career-question tool with six prompts in fresh Codex chats. Four factual known positives and two behavior criteria were fixed before the chats answered. Official sources supported all 12 players returned by the two modern queries. The four factual queries recovered two of four preselected known positives. The historical birth-cohort and senior-national-team queries each returned zero and missed a known positive. Both behavior cases passed. These counts describe the selected cases and the observed answer sets.
 
-The code and generated evidence are in the project’s `src/31_analyze_club_combinations.py`, `results/club_combination_analysis.md`, and `results/club_combination_audit.csv`. The two official-source audits document the supporting match records. The project’s `RUNNING.md` records the reproduction command.
+The code and generated evidence are in the project’s `src/31_analyze_club_combinations.py`, `results/club_combination_analysis.md`, and `results/club_combination_audit.csv`. The [leader match audit](results/leader-match-verification.md) lists the official sources behind both headline scores. The [blind evaluation summary](results/blind-evaluation-results.md) reports the official-match checks and the six first-response outcomes. The project’s `RUNNING.md` records the reproduction command.
 
 ## Conclusion
 
