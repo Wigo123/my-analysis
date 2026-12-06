@@ -17,15 +17,11 @@ Which football players can answer the greatest number of club pairs in a chosen 
 
 ## Run locally
 
-Use Python 3.12 from the repository root. Obtain the project’s Football Data from Transfermarkt input separately, place it at `data/raw/archive.zip`, and compare its SHA-256 with the value in the data dictionary. Keep the source archive, generated databases, and per-player answers local.
-
-```powershell
-python -m pip install -r requirements.txt
-python src/01_validate_inputs.py
-python src/02_build_eligibility.py
-python src/03_club_intersection.py --clubs Chelsea "Manchester City"
-```
-
-The modern query uses the inclusive 2012-07-03 to 2026-06-28 evidence window and the competition and club rules in `eligibility_policy.json`. It reports aggregate counts in the terminal and saves identifying evidence in local `outputs/answers/` files. The audit and query scripts make zero model calls. The shared audit script omits the identifying fixtures retained in the local development copy.
+Start with the [reproduction data release](https://github.com/Wigo123/my-analysis/releases/tag/poss-play-reproduction-v1) and
+[run instructions](RUNNING.md). They provide the exact study archive and a
+prepared modern query index. After setup, Codex can call
+`src/24_ask_career_v2.py` from the cloned repository to answer modern questions.
+Historical and senior-national-team queries use the separate reviewed inputs
+described in the run instructions.
 
 The [input audit](results/audit_summary.md), [eligibility build](results/eligibility_summary.md), and [club-pair analysis](results/club_combination_analysis.md) are complete. See [running the final analysis](RUNNING.md) for reproduction commands and [blind evaluation results](results/blind-evaluation-results.md) for the frozen agent pilot.

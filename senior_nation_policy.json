@@ -1,0 +1,9 @@
+{
+  "version":"senior-represented-nation-v1",
+  "definition":"At least one evidenced actual appearance for the men's senior national team; senior friendlies may count. Not citizenship, birthplace, eligibility, youth/B-team caps or unused squad membership.",
+  "dataset_competitions":{"FIWC":"world-cup","AFCN":"africa-cup-of-nations","EURO":"uefa-euro","COPA":"copa-america","AFAC":"afc-asian-cup"},
+  "missing":"Unknown/unobserved representation is not proof of no caps. Preserve each evidenced nation separately if more than one senior team was represented.",
+  "aliases":{"english":"England","dutch":"Netherlands","holland":"Netherlands","french":"France","german":"Germany","spanish":"Spain","portuguese":"Portugal","italian":"Italy","brazilian":"Brazil","argentine":"Argentina","argentinian":"Argentina","scottish":"Scotland","welsh":"Wales","northern irish":"Northern Ireland"},
+  "classification_sources":["https://www.thefa.com/~/media/files/thefaportal/governance-docs/registrations/players-gbe-criteria-2014-15.ashx","https://www.cafonline.com/news/caf-invites-its-member-associations-mas-to-submit-bids-to-host-the-caf-africa-cup-of-nations-afcon-2028-2032-and-2036/"],
+  "external_review":"Reviewed federation/organizer evidence of actual senior participation may supply historical evidence outside the sparse dataset window. It is agent review, not human gold labeling."
+}

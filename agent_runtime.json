@@ -1,0 +1,10 @@
+{
+  "harness": "Codex desktop chat",
+  "language_model": "Selected model of the current Codex session",
+  "exact_model_label": null,
+  "model_label_status": "Not exposed to the script; user could not locate the label. Do not guess.",
+  "backend": "Local Python 3.12.14 and SQLite",
+  "additional_script_model_calls": false,
+  "identifying_data": "Local answer files and databases only; stdout/logs contain aggregate findings and club metadata",
+  "evaluation_status": "Working in-chat tool with development and functional pilot; not a blind model benchmark"
+}
