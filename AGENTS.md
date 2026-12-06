@@ -8,3 +8,4 @@
 - Keep identifying records, answer files, grader materials, and credentials local. Log model calls, model versions when visible, and shareable prompts and outputs without exposing identifying data.
 - Separate planned and exploratory analysis. State uncertainty and unsupported claims. Do not infer causation from a descriptive comparison.
 - Record mistakes, how they were detected, what they affected, and how they were corrected in `mistakes.md`.
+- For a football career query, interpret the question and use `src/24_ask_career_v2.py`. If required inputs are absent, explain the setup in `RUNNING.md`. Use only aggregate counts in chat and ask for clarification when club, nation, or date meaning is ambiguous.

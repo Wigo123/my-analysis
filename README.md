@@ -17,11 +17,9 @@ Which football players can answer the greatest number of club pairs in a chosen 
 
 ## Run locally
 
-Start with the [reproduction data release](https://github.com/Wigo123/my-analysis/releases/tag/poss-play-reproduction-v1) and
-[run instructions](RUNNING.md). They provide the exact study archive and a
-prepared modern query index. After setup, Codex can call
-`src/24_ask_career_v2.py` from the cloned repository to answer modern questions.
-Historical and senior-national-team queries use the separate reviewed inputs
-described in the run instructions.
+Start with the [full setup instructions](RUNNING.md#full-setup-from-a-fresh-clone).
+The setup installs the modern, historical, and senior-national-team routes
+from the pinned release assets and publisher sources. It includes an aggregate
+verification command. The run instructions also describe the shorter modern-only setup.
 
 The [input audit](results/audit_summary.md), [eligibility build](results/eligibility_summary.md), and [club-pair analysis](results/club_combination_analysis.md) are complete. See [running the final analysis](RUNNING.md) for reproduction commands and [blind evaluation results](results/blind-evaluation-results.md) for the frozen agent pilot.

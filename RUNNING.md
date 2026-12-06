@@ -1,6 +1,32 @@
 # Run Possession Play
 
-## Get the data
+## Full setup from a fresh clone
+
+Use Python 3.12 and sign in to [GitHub CLI](https://cli.github.com/) with an
+account that has access to this private repository. From the repository root:
+
+```powershell
+python -m pip install -r requirements.txt
+python -X utf8 src/32_setup_reproduction.py
+python -X utf8 src/33_verify_reproduction.py
+```
+
+The setup downloads three checksum-pinned assets from the
+[GitHub release](https://github.com/Wigo123/my-analysis/releases/tag/poss-play-reproduction-v1):
+the original modern archive, the prepared modern index, and the reviewed v2
+evidence. It fetches the two historical CSVs directly from the original
+publisher at a fixed commit, then rebuilds the historical and senior-national-team
+SQLite indexes locally. The initial import needs several gigabytes of free
+disk space and may take a few minutes. The resulting runtime files are Git-ignored.
+
+If GitHub CLI is unavailable, download `archive.zip`, `modern-index.zip`, and
+`reviewed-v2-evidence.zip` from the release into one folder and run
+`python -X utf8 src/32_setup_reproduction.py --downloads PATH_TO_FOLDER`.
+The Python setup still needs internet access to fetch the pinned historical
+CSV files. The reviewed records and input snapshots match the study, while
+locally rebuilt database bytes and query IDs can differ by environment.
+
+## Get only the modern data
 
 Download the exact study inputs from the [GitHub release](https://github.com/Wigo123/my-analysis/releases/tag/poss-play-reproduction-v1).
 Put `archive.zip` at `data/raw/archive.zip`. For the quickest setup, extract
@@ -41,9 +67,22 @@ Local rankings and match evidence are written to `results/local/`.
 
 ## Historical routes and blind pilot
 
-The v2 endpoint source is included. Historical birth-cohort and senior-national-team
-queries need the original project's separate reviewed catalog and indexes. Those
-inputs depend in part on a supplementary archive with unconfirmed redistribution
-terms. The release runs the modern route. The
-[blind evaluation summary](results/blind-evaluation-results.md) records all six
-first-response results from the full local v2 setup.
+After the full setup, try these reviewed queries:
+
+```powershell
+python -X utf8 src/24_ask_career_v2.py --clubs Liverpool Chelsea --birth-year-from 1970 --birth-year-to 1979
+python -X utf8 src/24_ask_career_v2.py --clubs "Manchester United" --nation Argentina
+```
+
+For the original Codex workflow, open this checkout in Codex and ask a career
+question in plain English. Tell Codex to use the v2 endpoint and report the
+tool's aggregate counts and coverage. The deterministic backend also works
+directly through the Python commands above.
+
+The [six pilot prompts](results/blind-evaluation-runner.md) can be run in fresh
+Codex chats against the installed endpoint. The verification script checks the
+four factual case counts and the endpoint's rejection of the ambiguous national
+team label. The actual clarification and date-limitation responses belong to
+the Codex workflow. The [original pilot summary](results/blind-evaluation-results.md)
+records those first responses. The private grading key and original answer files
+are separate from the runnable project.
